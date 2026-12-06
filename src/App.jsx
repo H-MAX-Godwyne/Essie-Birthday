@@ -74,11 +74,15 @@ function CinematicIntro({ onEnter }) {
         <div className="intro-line" />
 
         <h1 className="intro-name">
-          ESSY <span>#</span> NONIOT
+          <span>ESSY HER</span>
         </h1>
 
         <p className="intro-subtitle">
           A world created just for you.
+
+        </p>
+        <p className="intro-subtitle">
+          Created with love by Him.
         </p>
 
         <div className="intro-date">
