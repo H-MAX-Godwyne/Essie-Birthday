@@ -74,7 +74,7 @@ function CinematicIntro({ onEnter }) {
         <div className="intro-line" />
 
         <h1 className="intro-name">
-          ESSIE <span>&</span> DOTTIE
+          ESSY <span>#</span> NONIOT
         </h1>
 
         <p className="intro-subtitle">
@@ -181,13 +181,11 @@ function HomePage() {
       {/* Homepage wrapper: balloons decorate the whole homepage */}
       <div className="birthday-homepage">
 
-        <HomeDecorations />
-
         {/* NAVIGATION */}
         <nav className="navbar">
           <a className="brand" href="#home">
             <span className="brand-symbol">E.</span>
-            <span>ESSIE <i>|</i> DOTTIE</span>
+            <span>ESSY <i>#</i> NONIOT</span>
           </a>
 
           <div className="nav-links">
